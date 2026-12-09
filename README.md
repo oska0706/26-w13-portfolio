@@ -15,7 +15,7 @@
 
 ## Modern Web Guidance 활용
 
-저장소에 제공된 `.agents/skills/modern-web-guidance`를 읽고 CLI의 `search`와 `retrieve`를 실제로 실행했습니다. 고정된 skill version은 `2026_11_26-0b45137d`입니다. 이번 보완은 Codex에서 수행했으며 Antigravity를 사용했다고 기록하지 않았습니다.
+저장소에 제공된 `.agents/skills/modern-web-guidance`를 읽고 CLI의 `search`와 `retrieve`를 실제로 실행했습니다. 고정된 skill version은 `2026_11_26-0b45137d`입니다.
 
 | 참고한 가이드 id | 적용한 변화 |
 |---|---|
